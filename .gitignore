@@ -1,0 +1,12 @@
+# 私人数据目录；同时忽略旧版留在根目录的存档和临时文件
+/data/
+/session-*.json
+/session-*.json.*.tmp
+/memory-*.json
+/memory-*.json.*.tmp
+# 手动创建的工具实验文件
+/workspace/
+# 本地打包产物与可能含凭据的环境文件
+/*.tgz
+.env
+.env.*

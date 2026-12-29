@@ -1,0 +1,17 @@
+{
+  "name": "mini-agent",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "start": "node agent.js",
+    "demo": "node demo.js",
+    "test": "node --test tests/agent.test.js"
+  },
+  "files": [
+    "agent.js", "models.js", "tools.js", "demo.js", "tests/agent.test.js",
+    "lib/runtime.js", "lib/product.js", "lib/events.js", "lib/hooks.js", "lib/extensions.js",
+    "lib/mcp-client.js", "lib/mcp-server.js", "skills/review.md", "extensions/recap.js"
+  ]
+}
